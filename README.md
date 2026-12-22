@@ -5,7 +5,7 @@
                            |       F A B I O   C.       |
        tracker     ----> X |           a k a            |
                            |          r y u w           |
-       popup       ----> X |                            |
+       riquadri    ----> X |                            |
                            |        = adBlock =         |
        banner      ----> X  \                          /
                              \      .----------.      /
@@ -34,7 +34,7 @@ Nessuna lista riconosce tutto, e le finestre popup separate restano affidate al 
 Firefox. Per questo ogni richiesta fermata si può controllare nel registro, e chi vuole sostenere un
 sito può escluderlo con un clic.
 
-> **Stato: in sviluppo (0.2.1).** Funziona, ma va ancora provata su molti siti.
+> **Stato: in sviluppo (0.2.2).** Funziona, ma va ancora provata su molti siti.
 > Per ora si installa solo come componente temporaneo, perché non è firmata da Mozilla.
 
 ## Cosa fa
@@ -59,6 +59,18 @@ Servono Firefox 142 o successivo e Node.js 20 o successivo.
 In Firefox aprire `about:debugging#/runtime/this-firefox`, premere **Carica componente
 aggiuntivo temporaneo** e scegliere `dist/manifest.json`. Resta attiva fino alla chiusura di Firefox.
 Conviene disattivare gli altri ad blocker durante la prova.
+
+## Build instructions
+
+For reviewers and for anyone who wants to reproduce the package. Built on Ubuntu 26.04 (x86_64) with
+Node.js 22.22.1 and npm 9.2.0. All tools are open source and run locally; exact versions of the
+dependencies are pinned in `package-lock.json`.
+
+    npm ci
+    npm run build
+
+The result is in `dist/` and matches the content of the submitted package. `background.js` and
+`contenuto.js` are bundled with esbuild and not minified; every other file is copied from `src/`.
 
 ## Privacy
 

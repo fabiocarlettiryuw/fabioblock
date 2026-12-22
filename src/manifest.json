@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Fabio C. aka ryuw adBlock",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Blocca pubblicità e tracciamento con liste a scelta. Leggera e open source.",
   "icons": { "48": "icona.svg", "96": "icona.svg" },
   "permissions": ["<all_urls>", "webRequest", "webRequestBlocking", "storage", "unlimitedStorage", "alarms"],
