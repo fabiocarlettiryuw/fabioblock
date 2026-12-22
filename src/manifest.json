@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
-  "name": "FabioBlock",
-  "version": "0.1.0",
+  "name": "Fabio C. aka ryuw adBlock",
+  "version": "0.2.0",
   "description": "Blocca pubblicità e tracciamento con liste a scelta. Leggera e open source.",
   "icons": { "48": "icona.svg", "96": "icona.svg" },
   "permissions": ["<all_urls>", "webRequest", "webRequestBlocking", "storage", "unlimitedStorage", "alarms"],
@@ -13,7 +13,7 @@
     "all_frames": true,
     "match_about_blank": true
   }],
-  "browser_action": { "default_icon": "icona.svg", "default_title": "FabioBlock", "default_popup": "popup.html" },
+  "browser_action": { "default_area": "navbar", "default_icon": "icona.svg", "default_title": "Fabio C. aka ryuw adBlock", "default_popup": "popup.html" },
   "options_ui": { "page": "opzioni.html", "open_in_tab": true },
   "browser_specific_settings": {
     "gecko": {

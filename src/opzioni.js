@@ -9,7 +9,7 @@ function descrivi(l) {
 }
 
 async function mostra() {
-  const { liste, esclusi } = await chiedi("liste");
+  const { liste, esclusi, lan } = await chiedi("liste");
   $("liste").replaceChildren(...liste.map(l => {
     const riga = crea("li"), etichetta = crea("label"), testo = crea("span");
     const casella = Object.assign(crea("input"), { type: "checkbox", checked: l.attiva });
@@ -25,6 +25,7 @@ async function mostra() {
     }
     return riga;
   }));
+  $("lan").checked = lan;
   $("nessuno").hidden = esclusi.length > 0;
   $("esclusi").replaceChildren(...esclusi.map(h => {
     const riga = crea("li"), nome = crea("label", h), via = crea("button", "Riattiva il blocco");
@@ -53,6 +54,7 @@ async function esegui(comando, dati) {
   return ok;
 }
 
+$("lan").onchange = () => esegui("cambiaLan", { valore: $("lan").checked });
 $("aggiorna").onclick = () => esegui("aggiornaTutte");
 $("nuova").onsubmit = async e => {
   e.preventDefault();
