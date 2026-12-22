@@ -1,7 +1,7 @@
-# RyuwBlock
+# FabioBlock
 
 Estensione per Firefox che blocca pubblicità e tracciamento con liste a scelta.
-Progetto di Fabio Carletti aka Ryuw.
+Progetto di Fabio Carletti.
 
 ## Comandi
 
