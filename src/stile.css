@@ -28,3 +28,4 @@ input[type=url] { flex: 1; min-width: 0; font: inherit; padding: 8px 10px; borde
 table { border-collapse: collapse; width: 100%; font-size: 14px; }
 th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--riga); }
 td.lungo { overflow-wrap: anywhere; min-width: 220px; font-family: ui-monospace, monospace; font-size: 13px; }
+.disegno { margin: 16px 0 20px; overflow-x: auto; font: 13px/1.25 ui-monospace, monospace; color: var(--accento); }
