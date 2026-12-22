@@ -18,6 +18,22 @@
 Estensione per Firefox che blocca pubblicità e tracciamento con liste a scelta.
 Leggera, trasparente e open source. Progetto di Fabio Carletti.
 
+Navigare oggi significa spesso chiudere banner, aspettare riquadri che coprono il testo e cercare
+l'articolo in mezzo agli annunci. Il fastidio è la parte che si vede. Quella che non si vede è il
+tracciamento: molti banner caricano codice di altre aziende, che può riconoscere chi legge e seguirlo
+da un sito all'altro, fino a ricostruirne interessi e abitudini.
+
+Questa estensione nasce per due motivi:
+
+- **Privacy:** le richieste riconosciute dalle liste vengono fermate prima di partire. Se il codice
+  di chi traccia non viene caricato, non può raccogliere nulla.
+- **Pulizia:** meno annunci e riquadri significa pagine più leggibili, meno dati scaricati e meno
+  occasioni di finire su una pubblicità ingannevole.
+
+Nessuna lista riconosce tutto, e le finestre popup separate restano affidate al blocco integrato di
+Firefox. Per questo ogni richiesta fermata si può controllare nel registro, e chi vuole sostenere un
+sito può escluderlo con un clic.
+
 > **Stato: in sviluppo (0.2.1).** Funziona, ma va ancora provata su molti siti.
 > Per ora si installa solo come componente temporaneo, perché non è firmata da Mozilla.
 
