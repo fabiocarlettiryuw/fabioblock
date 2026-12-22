@@ -83,6 +83,10 @@ Il codice di questo repository è distribuito con licenza [GPL 3.0 o successiva]
 
 ## In English
 
+Banners and overlays are the visible part of the problem. The hidden part is tracking: third-party
+code that can recognise readers and follow them from site to site. This project aims for more privacy
+and cleaner pages, and lets you check every blocked request.
+
 A lightweight, open source Firefox extension that blocks ads and trackers with selectable filter
 lists. It also strips tracking parameters from links, shows which rule blocked each request and
 leaves your local network alone. It collects no data. Built on the Ghostery adblocker engine.
