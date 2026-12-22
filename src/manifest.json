@@ -1,0 +1,25 @@
+{
+  "manifest_version": 2,
+  "name": "RyuwBlock",
+  "version": "0.1.0",
+  "description": "Blocca pubblicità e tracciamento con liste a scelta. Leggera e open source.",
+  "icons": { "48": "icona.svg", "96": "icona.svg" },
+  "permissions": ["<all_urls>", "webRequest", "webRequestBlocking", "storage", "unlimitedStorage", "alarms"],
+  "background": { "scripts": ["background.js"] },
+  "content_scripts": [{
+    "matches": ["http://*/*", "https://*/*"],
+    "js": ["contenuto.js"],
+    "run_at": "document_start",
+    "all_frames": true,
+    "match_about_blank": true
+  }],
+  "browser_action": { "default_icon": "icona.svg", "default_title": "RyuwBlock", "default_popup": "popup.html" },
+  "options_ui": { "page": "opzioni.html", "open_in_tab": true },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ryuwblock@fabiocarlettiryuw",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}
