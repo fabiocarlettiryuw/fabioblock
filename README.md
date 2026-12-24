@@ -2,11 +2,11 @@
 
                             ____________________________
        pubblicità  ----> X |                            |
-                           |       F A B I O   C.       |
-       tracker     ----> X |           a k a            |
-                           |          r y u w           |
-       riquadri    ----> X |                            |
-                           |        = adBlock =         |
+                           |                            |
+       tracker     ----> X |       F A B I O   C.       |
+                           |                            |
+       riquadri    ----> X |        = adBlock =         |
+                           |                            |
        banner      ----> X  \                          /
                              \      .----------.      /
                               \     | STOP ADS |     /
